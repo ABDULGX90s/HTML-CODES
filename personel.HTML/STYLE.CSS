@@ -1,5 +1,6 @@
 body {
-    background-color: darkblue;
+    background-color: rgb(0, 0, 17);
+    color: aliceblue;
     background-image: -moz-linear-gradient(to bottom,darkblue,navy);
     background-repeat: no-repeat;
     background-position: top center;
@@ -12,7 +13,27 @@ border-radius: 16px;
 text-align: center;
 color: beige;
 }
-.fact-card h2 {
-    color: coral;
+.fact-card {
+background-color: mediumpurple;
+border-radius: 7px;
+color: aliceblue;
 }
- 
+.fact-card h2 {
+    color: rgb(80, 220, 255);
+}
+ .star{
+    width: 60px;
+    height: 60px;
+    background-color: gold;
+    border-radius:50% ;
+    animation: twinkle 2s infinite alternate ;
+ }
+ @keyframes twinkle {
+    from {background-color: gold;}
+    to {background-color: aliceblue;}
+ }
+
+ .footer-text {
+    text-align: center;
+    color: rgb(159, 255, 16);
+ }
